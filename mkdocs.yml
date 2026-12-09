@@ -27,6 +27,7 @@ nav:
           - Результаты и скриншоты: research/measurements.md
           - Тестовая страница: research/stress.md
       - Протокол и воспроизведение: research/reproduction.md
+      - Ход работы, публикация и отладка: lab-1/workflow.md
   - Задание 2. Развертывание агента для решения научных задач:
       - lab-2/index.md
       - T1. Сравнение платформ автономных агентов: research/agent-platform.md
