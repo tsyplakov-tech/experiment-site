@@ -6,6 +6,8 @@ theme:
   name: material
   language: ru
   font: false
+  features:
+    - navigation.indexes
   icon:
     repo: fontawesome/brands/github
   palette:
@@ -18,12 +20,18 @@ theme:
 
 nav:
   - Главная: index.md
-  - Сравнение генераторов: research/comparison.md
-  - Выбор агентной платформы: research/agent-platform.md
-  - Стресс-тест:
-      - Результаты и скриншоты: research/measurements.md
-      - Тестовая страница: research/stress.md
-  - Воспроизведение: research/reproduction.md
+  - Задание 1. Генераторы статических сайтов для публикации результатов исследований:
+      - lab-1/index.md
+      - Сравнение генераторов (T1): research/comparison.md
+      - Стресс-тест (P2):
+          - Результаты и скриншоты: research/measurements.md
+          - Тестовая страница: research/stress.md
+      - Протокол и воспроизведение: research/reproduction.md
+  - Задание 2. Развертывание агента для решения научных задач:
+      - lab-2/index.md
+      - T1. Сравнение платформ автономных агентов: research/agent-platform.md
+      - P1. Развёртывание ductor и проверка автономности: lab-2/deployment.md
+  - Задание 3. Проектирование экспериментального стенда. Часть 1/2: lab-3/index.md
 
 plugins:
   - search:
